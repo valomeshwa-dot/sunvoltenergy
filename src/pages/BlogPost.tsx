@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { supabase } from "@/lib/supabase";
-import { Calendar, Clock, Share2, ArrowLeft } from 'lucide-react';
+import { Calendar, Clock, Share2, ArrowLeft, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 interface Post {
